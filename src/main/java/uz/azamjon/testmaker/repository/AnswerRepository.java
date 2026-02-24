@@ -14,7 +14,6 @@ public class AnswerRepository {
     private JdbcTemplate jdbcTemplate;
     public AnswerRepository(JdbcTemplate jdbcTemplate) {
         this.jdbcTemplate = jdbcTemplate;
-        System.out.println("Mana qara shu yerga:");
         for (Answer answer : findByQuestionId(14)) {
             System.out.println(answer);
         }
